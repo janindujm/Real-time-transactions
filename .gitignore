@@ -1,0 +1,5 @@
+producer/__pycache__/
+**/.terraform/
+*.tfstate
+*.tfstate.*
+terraform/terraform.lock.hcl
